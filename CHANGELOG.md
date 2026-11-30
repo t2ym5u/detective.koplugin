@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.5] - 2026-11-30
+
+### Changed
+- Picks up game-common 1.22.0: grid topology and hexagon drawing for the new
+  board variants, and the Daily Challenge's board of the day. No change to
+  this game.
+
 ## [1.4.4] - 2026-11-24
 
 ### Changed
