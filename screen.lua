@@ -372,6 +372,15 @@ function DetectiveScreen:onNewGame()
     self:rebuild()
 end
 
+-- Records (game-common's puzzle_stats.lua): solo cases solved by a right
+-- accusation (a wrong one or the solution shown is not one, nor a case
+-- solved with a hint), per level; a daily case is reported to the
+-- Dashboard. ScreenBase keeps the multiplayer and two-reader modes out.
+function DetectiveScreen:solveRecord()
+    if self.party or self.duo or not self.board or self.board.over ~= "solved" then return nil end
+    return { level = self.board.level or self.level }
+end
+
 function DetectiveScreen:isRoundOver()
     if self.duo and not self.board then return true end
     return self.board ~= nil and self.board.over ~= nil
