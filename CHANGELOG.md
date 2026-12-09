@@ -1,5 +1,33 @@
 # Changelog
 
+## [1.6.0] - 2026-12-09
+
+### Added
+- Many more English cases: 363 crimes instead of 90, 325 suspects instead
+  of 183, 183 places instead of 116 and 194 objects instead of 125, spread
+  over the five themes. French content is unchanged.
+
+### Changed
+- Picks up game-common 1.25.0: board zoom with clue bands on every side,
+  board refreshes through the screen.
+- Because the English content grew, today's English Daily Challenge case
+  changes once, and a Case for Two game code dealt in English gives the same
+  case only when both readers run this version or later: a reader on an
+  older version deals a different case from the same code.
+- Content clean-up in both languages: characters still under copyright or
+  trademark are gone (Hercule Poirot, Miss Marple, Tarzan, Zorro in English;
+  Tintin and friends, Astérix, Obélix, Panoramix, Gaston Lagaffe, the Little
+  Prince, Le Petit Nicolas, Babar, Fantômette, Maigret, Miss Marple, Pippi,
+  Mary Poppins, Bilbo and Gandalf in French, with their cases and places),
+  and so are Martin Luther King, Amelia Earhart and Captain Scott. They are
+  replaced by public-domain characters (nursery rhymes and fairy tales in
+  English; the Three Musketeers, Molière, commedia dell'arte and classic
+  French novels in French) and by two explorers and a medieval abbess.
+  English keeps 363 cases; French has 335 instead of 334. Because the lists
+  changed, today's Daily Challenge case changes once in both languages, and a
+  Case for Two code gives the same case only when both readers run this
+  version or later.
+
 ## [1.5.0] - 2026-12-09
 
 ### Added

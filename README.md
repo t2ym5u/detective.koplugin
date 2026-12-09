@@ -72,7 +72,7 @@ lay the reader in the middle of the table and investigate together.
 - **Show solution** fills the grid and closes the case.
 - Cases in French or English (*Language* setting, defaults to KOReader's
   language): in French about 330 crimes, 310 suspects, 200 places and 190
-  objects; in English about 90 crimes, 180 suspects, 116 places and 125
+  objects; in English about 360 crimes, 320 suspects, 180 places and 190
   objects; with a *Theme* setting (all, history, art, science, fiction,
   world) to pick which ones a case draws from.
   Interface in English, French, Spanish and German.
